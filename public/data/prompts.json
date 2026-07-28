@@ -1,0 +1,154 @@
+[
+  {
+    "id": "editly_001",
+    "title": "Luxury Car Portrait Edit",
+    "category": ["Luxury", "Cinematic"],
+    "tags": ["car", "night", "portrait", "neon"],
+    "beforeImage": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "afterImage": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "prompt": "Transform this portrait into a cinematic, luxury car advertisement. Enhance the neon reflections on the car, create a moody atmosphere with dark contrasting shadows, and emphasize the sleek lines of the vehicle. Render in 8k resolution, photorealistic.",
+    "instructions": [
+      "Open your AI image tool (e.g., ChatGPT or Midjourney).",
+      "Upload your original car photo.",
+      "Upload the reference background image.",
+      "Paste the provided prompt.",
+      "Generate and refine if necessary."
+    ],
+    "references": [
+      {
+        "name": "Neon City Background",
+        "type": "image",
+        "download": "https://google.com"
+      }
+    ],
+    "featured": true,
+    "createdAt": "2026-07-28"
+  },
+  {
+    "id": "editly_002",
+    "title": "Professional Business Headshot",
+    "category": ["Business"],
+    "tags": ["portrait", "professional"],
+    "beforeImage": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "afterImage": "https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "prompt": "Convert this casual photo into a high-end corporate headshot. Give the subject a tailored navy blue suit. The background should be a blurred modern office space with soft, natural window lighting. Ensure the skin tones are natural and the expression is confident.",
+    "instructions": [
+      "Upload your casual portrait.",
+      "Paste the prompt into ChatGPT with DALL-E 3.",
+      "Ensure the aspect ratio is set appropriately for a headshot."
+    ],
+    "references": [],
+    "featured": true,
+    "createdAt": "2026-07-27"
+  },
+  {
+    "id": "editly_003",
+    "title": "Intense Gym Workout Cover",
+    "category": ["Gym"],
+    "tags": ["fitness", "portrait"],
+    "beforeImage": "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "afterImage": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "prompt": "Create an intense, gritty fitness magazine cover shot from this image. Add dramatic overhead gym lighting, emphasize sweat and muscle definition, and change the background to a dark, industrial gym environment. High contrast, cinematic color grading.",
+    "instructions": [
+      "Upload your gym selfie.",
+      "Upload the industrial gym background reference.",
+      "Paste the prompt and generate."
+    ],
+    "references": [
+      {
+        "name": "Industrial Gym Background",
+        "type": "image",
+        "download": "https://google.com"
+      }
+    ],
+    "featured": false,
+    "createdAt": "2026-07-26"
+  },
+  {
+    "id": "editly_004",
+    "title": "Dreamy Wedding Moment",
+    "category": ["Wedding"],
+    "tags": ["couple", "nature"],
+    "beforeImage": "https://images.unsplash.com/photo-1519741497674-611481863552?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "afterImage": "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "prompt": "Enhance this couple's photo to look like a magical wedding shot. Add a golden hour sunset glow, soften the focus for a romantic ethereal feel, and enrich the colors of the surrounding nature. Make the lighting warm and inviting.",
+    "instructions": [
+      "Upload the couple's photo.",
+      "Paste the prompt."
+    ],
+    "references": [],
+    "featured": true,
+    "createdAt": "2026-07-25"
+  },
+  {
+    "id": "editly_005",
+    "title": "Fantasy Avatar Transformation",
+    "category": ["Fantasy"],
+    "tags": ["magic", "portrait"],
+    "beforeImage": "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "afterImage": "https://images.unsplash.com/photo-1618336753974-aae8e04506aa?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "prompt": "Turn this person into a high-fantasy elven warrior. Add subtle pointed ears, glowing magical eyes, and ornate fantasy armor. Set the background to a mystical, glowing forest with floating light particles. Render in a highly detailed digital art style.",
+    "instructions": [
+      "Upload your portrait.",
+      "Upload the armor reference image.",
+      "Paste the prompt and generate."
+    ],
+    "references": [
+      {
+        "name": "Ornate Armor Reference",
+        "type": "image",
+        "download": "https://google.com"
+      }
+    ],
+    "featured": false,
+    "createdAt": "2026-07-24"
+  },
+  {
+    "id": "editly_006",
+    "title": "iPhone Night Mode Enhancement",
+    "category": ["iPhone", "Cinematic"],
+    "tags": ["night", "neon"],
+    "beforeImage": "https://images.unsplash.com/photo-1555099962-4199c345e5dd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "afterImage": "https://images.unsplash.com/photo-1519999482648-25049ddd37b1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "prompt": "Upgrade this blurry night photo to look like it was shot on the latest iPhone in Night Mode. Reduce noise, sharpen details, and enhance the neon colors in the scene. Balance the exposure so the shadows are deep but the highlights aren't blown out.",
+    "instructions": [
+      "Upload the low-light photo.",
+      "Paste the prompt."
+    ],
+    "references": [],
+    "featured": false,
+    "createdAt": "2026-07-23"
+  },
+  {
+    "id": "editly_007",
+    "title": "Vintage Film Look",
+    "category": ["Cinematic"],
+    "tags": ["portrait"],
+    "beforeImage": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "afterImage": "https://images.unsplash.com/photo-1532298229144-0ec0c57515c7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "prompt": "Apply a vintage 35mm film aesthetic to this photo. Add a subtle film grain, slightly desaturate the colors, and give it a warm, nostalgic color grade. Introduce soft light leaks on the edges of the frame.",
+    "instructions": [
+      "Upload your photo.",
+      "Paste the prompt."
+    ],
+    "references": [],
+    "featured": false,
+    "createdAt": "2026-07-22"
+  },
+  {
+    "id": "editly_008",
+    "title": "Cyberpunk Cityscape",
+    "category": ["Cinematic"],
+    "tags": ["night", "neon", "car"],
+    "beforeImage": "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "afterImage": "https://images.unsplash.com/photo-1601042879364-f3947d3f9c16?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "prompt": "Transform this normal city street into a futuristic cyberpunk metropolis. Add holographic neon signs, rain-slicked streets reflecting the neon lights, and flying vehicles in the background. Dense, atmospheric, and highly detailed.",
+    "instructions": [
+      "Upload the city photo.",
+      "Paste the prompt."
+    ],
+    "references": [],
+    "featured": true,
+    "createdAt": "2026-07-21"
+  }
+]

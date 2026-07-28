@@ -1,0 +1,6 @@
+{
+  "name": "Editly",
+  "description": "A frontend-only AI photo editing prompt library.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

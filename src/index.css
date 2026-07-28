@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .counter-reset-step {
+    counter-reset: step;
+  }
+}
+
